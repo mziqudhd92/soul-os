@@ -41,7 +41,7 @@
   "license": "MIT",
   "dependencies": {
     "@types/node": "^26.6.5",
-    "typescript": "^7.0.2"
+    "typescript": "^7.1.2"
   },
   "devDependencies": {
     "vitest": "^5.0.5"
